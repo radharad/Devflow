@@ -1,16 +1,19 @@
 # 🚀 DevFlow - React Landing Page
 
-A modern, responsive landing page built with **React**, **Vite**, and **Tailwind CSS**. The project showcases a premium SaaS-style interface with reusable components, clean UI, and responsive design.
+A modern, responsive landing page built with **React**, **Vite**, and **Tailwind CSS**.  
+This project showcases a premium SaaS-style interface with reusable components, clean UI, and responsive design.
+
+---
+
+## 🌐 Live Demo
+
+[View Live Website](https://frontenddeveloperflow.netlify.app/)
 
 ---
 
 ## 📸 Preview
 
-Demo Link - frontenddeveloperflow.netlify.app
-
-```
-public/preview.png
-```
+![DevFlow Preview](./public/preview.png)
 
 ---
 
@@ -23,7 +26,7 @@ public/preview.png
 - Features section
 - Workflow section
 - Pricing plans
-- Testimonials
+- Testimonials section
 - Newsletter subscription UI
 - Footer with navigation links
 - Smooth hover animations
@@ -38,5 +41,3 @@ public/preview.png
 - Tailwind CSS
 - JavaScript (ES6+)
 - Lucide React Icons
-
----
